@@ -274,6 +274,7 @@
     "lesson-4-double-star-system": 1091,
     "lesson-3-white-dwarf": 778,
     "lesson-2-star-structure-and-evolution": 412,
+    "lesson-10-xray": 584,
     "lesson-1-introduction": 1029,
     "index": 78
   },
@@ -374,6 +375,7 @@
     "index": 117
   },
   "astro-physics": {
+    "lesson-9-compact-objects": 294,
     "lesson-7-star-dying": 665,
     "lesson-6-polytropic-model": 1046,
     "lesson-5-nuclear-synthesis": 886,
@@ -465,7 +467,7 @@
     "956bau6f": 1844,
     "index": 296
   },
-  "total": 632238,
-  "lastUpdated": "2026-11-21T09:56:13.043Z",
-  "fileCount": 422
+  "total": 633116,
+  "lastUpdated": "2026-11-24T05:32:18.615Z",
+  "fileCount": 424
 }

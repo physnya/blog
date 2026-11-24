@@ -1,19 +1,19 @@
 {
-  "generatedAt": "2026-11-21T09:56:13.182Z",
+  "generatedAt": "2026-11-24T05:32:18.854Z",
   "counts": {
-    "notes": 338,
+    "notes": 340,
     "posts": 57,
     "talks": 68,
     "bangumi": 511
   },
   "latest": {
     "note": {
-      "path": "/astro-physics/lesson-7-star-dying/",
-      "title": "恒星末期演化",
-      "excerpt": "大多数 Wolf Rayet 星会因为强烈的星风将外层物质剥离，最终形成壳层剥离超新星. 脉动变星：具有周期 光度关系，通过测量它们的光变周期可以估算它们的光度，从而得到它们的...",
-      "isoDate": "2026-11-16T18:15:25.000Z",
-      "collectionTitle": "天体物理",
-      "collectionPath": "/astro-physics/"
+      "path": "/compact-object/lesson-10-xray/",
+      "title": "X-ray 源",
+      "excerpt": "X ray 双星：X ray 的光子难以穿过大气，其对应光子能量为 keV. 其中 keV 称为软 X ray，而余下波段称为硬 X ray. 1949 年人们第一次观测到来自...",
+      "isoDate": "2026-11-24T05:31:32.000Z",
+      "collectionTitle": "黑洞与致密天体",
+      "collectionPath": "/compact-object/"
     },
     "post": {
       "path": "/posts/tde-lecture/",
@@ -28,10 +28,10 @@
       ]
     },
     "talk": {
-      "path": "https://scg.owu.one/@physnya/statuses/01M7QVEXAQM8TKE3P74A47F9C9",
+      "path": "https://scg.owu.one/@physnya/statuses/01M802K0K2Z6D02HVAPH6A4VSE",
       "title": "最近一条动态",
-      "excerpt": "考试考完了但是觉得自己考得依托... 不过其实按照这个课的评分标准来说，期中只要及格，期末九十分以上的话也是能考到 A 的. 当然我并没有期末九十分的把握，按照今天的情况估计是能够比及格线稍微高一点的吧 (高一点吗？)",
-      "isoDate": "2026-11-18T17:32:20.185Z",
+      "excerpt": "我在凌晨啃食一只酱板鸭. 被卤料浸透的肌肉纤维划过我的食道. 我吞咽. 我只是有种一定要把这个瞬间写下来的想法，突如其来.",
+      "isoDate": "2026-11-21T22:10:50.082Z",
       "account": {
         "displayName": "physnya (复活...",
         "username": "physnya",
@@ -41,9 +41,9 @@
       },
       "media": [],
       "stats": {
-        "replies": 2,
+        "replies": 0,
         "reblogs": 0,
-        "favourites": 0
+        "favourites": 3
       }
     },
     "bangumi": {
