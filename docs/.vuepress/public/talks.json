@@ -1,5 +1,712 @@
 [
   {
+    "id": "01M9QW7H98RKJ7BMYT9103YMEY",
+    "created_at": "2026-12-13T14:17:10.696Z",
+    "edited_at": null,
+    "in_reply_to_id": "01M9QVRHWM1TK38A6625C2MEXS",
+    "in_reply_to_account_id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
+    "sensitive": false,
+    "spoiler_text": "",
+    "visibility": "public",
+    "language": "zh",
+    "uri": "https://scg.owu.one/users/physnya/statuses/01M9QW7H98RKJ7BMYT9103YMEY",
+    "url": "https://scg.owu.one/@physnya/statuses/01M9QW7H98RKJ7BMYT9103YMEY",
+    "replies_count": 0,
+    "reblogs_count": 0,
+    "favourites_count": 0,
+    "favourited": false,
+    "reblogged": false,
+    "muted": false,
+    "bookmarked": false,
+    "pinned": false,
+    "content": "<p>这两天看到太多太多「某某理论被 AI 借过了」的消息. 虽然之前也有很多，但是这几天是看到身边的同学就在疯狂地用 AI 来毁灭我们本来在做的那些理论，有一种起火烧到自家门前的焦虑.</p><p>然后又一次感觉到极为迷茫. 如果我做的这些东西已经可以完全地被替代，那么我就算去读博，去一个更好的平台、更好的课题组也毫无意义可言，我的存在已经失去了价值. 但是反过来说，如果我现在想要逃离这个体系，考虑就业的问题，现状更是一团乱麻：我已经为天体物理付出了这些年，我的知识体系都在朝这个方向倾斜，这段经历放在任何一个公司的面前都算是一种 debuff；如果现在想要开始了解某些行业的内容，又明显太晚.</p><p>根本搞不清楚自己要何去何从了.</p><p>如果把目光放近一点，或许我应该完全把科研任务交给 AI 完成了. 我对 AI 的任何指导都是在限制它发挥来着，我只需要审核结果就行了. 剩下的那些时间我还不如刷几道算法题让自己姑且算是有点竞争力，虽然这些微不足道的东西似乎并没有任何作用.</p><p>等到末日之后，大家再一起研究物理吧.</p>",
+    "reblog": null,
+    "application": {
+      "name": "Elk (canary)",
+      "website": "https://fedora.tail2d99f9.ts.net:5314"
+    },
+    "account": {
+      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
+      "username": "physnya",
+      "acct": "physnya",
+      "display_name": "physnya (质量流相撞的爆闪",
+      "locked": true,
+      "discoverable": true,
+      "indexable": false,
+      "noindex": true,
+      "bot": false,
+      "created_at": "2024-11-30T09:45:34.108Z",
+      "note": "<p>05 后，在读大学，物理系</p>",
+      "url": "https://scg.owu.one/@physnya",
+      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
+      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
+      "avatar_description": "夏目アンアン — 魔女化",
+      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
+      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
+      "followers_count": 22,
+      "following_count": 12,
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
+      "emojis": [],
+      "fields": [
+        {
+          "name": "菲兹克斯喵 の blog",
+          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
+          "verified_at": null
+        },
+        {
+          "name": "菲兹克斯喵 at Bangumi",
+          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
+          "verified_at": null
+        }
+      ],
+      "theme": "programmer-socks-auto.css",
+      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
+      "enable_rss": true,
+      "hide_collections": true,
+      "group": false
+    },
+    "media_attachments": [],
+    "mentions": [],
+    "tags": [],
+    "emojis": [],
+    "card": null,
+    "poll": null,
+    "text": "这两天看到太多太多「某某理论被 AI 借过了」的消息. 虽然之前也有很多，但是这几天是看到身边的同学就在疯狂地用 AI 来毁灭我们本来在做的那些理论，有一种起火烧到自家门前的焦虑.\n\n然后又一次感觉到极为迷茫. 如果我做的这些东西已经可以完全地被替代，那么我就算去读博，去一个更好的平台、更好的课题组也毫无意义可言，我的存在已经失去了价值. 但是反过来说，如果我现在想要逃离这个体系，考虑就业的问题，现状更是一团乱麻：我已经为天体物理付出了这些年，我的知识体系都在朝这个方向倾斜，这段经历放在任何一个公司的面前都算是一种 debuff；如果现在想要开始了解某些行业的内容，又明显太晚.\n\n根本搞不清楚自己要何去何从了.\n\n如果把目光放近一点，或许我应该完全把科研任务交给 AI 完成了. 我对 AI 的任何指导都是在限制它发挥来着，我只需要审核结果就行了. 剩下的那些时间我还不如刷几道算法题让自己姑且算是有点竞争力，虽然这些微不足道的东西似乎并没有任何作用.\n\n等到末日之后，大家再一起研究物理吧.",
+    "content_type": "text/markdown",
+    "interaction_policy": {
+      "can_favourite": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reply": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reblog": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      }
+    }
+  },
+  {
+    "id": "01M9QVRHWM1TK38A6625C2MEXS",
+    "created_at": "2026-12-13T14:08:59.796Z",
+    "edited_at": null,
+    "in_reply_to_id": null,
+    "in_reply_to_account_id": null,
+    "sensitive": false,
+    "spoiler_text": "",
+    "visibility": "public",
+    "language": "zh",
+    "uri": "https://scg.owu.one/users/physnya/statuses/01M9QVRHWM1TK38A6625C2MEXS",
+    "url": "https://scg.owu.one/@physnya/statuses/01M9QVRHWM1TK38A6625C2MEXS",
+    "replies_count": 1,
+    "reblogs_count": 0,
+    "favourites_count": 0,
+    "favourited": false,
+    "reblogged": false,
+    "muted": false,
+    "bookmarked": false,
+    "pinned": false,
+    "content": "<p>朝闻道，昼闻道，暮闻道，夜闻道。今日闻五道，明日闻十道，然后得一夕安寝。起视四境，而道又至矣。</p><p>(↑并非原创，仅仅借用来作为某种感慨)</p>",
+    "reblog": null,
+    "application": {
+      "name": "Elk (canary)",
+      "website": "https://fedora.tail2d99f9.ts.net:5314"
+    },
+    "account": {
+      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
+      "username": "physnya",
+      "acct": "physnya",
+      "display_name": "physnya (质量流相撞的爆闪",
+      "locked": true,
+      "discoverable": true,
+      "indexable": false,
+      "noindex": true,
+      "bot": false,
+      "created_at": "2024-11-30T09:45:34.108Z",
+      "note": "<p>05 后，在读大学，物理系</p>",
+      "url": "https://scg.owu.one/@physnya",
+      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
+      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
+      "avatar_description": "夏目アンアン — 魔女化",
+      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
+      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
+      "followers_count": 22,
+      "following_count": 12,
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
+      "emojis": [],
+      "fields": [
+        {
+          "name": "菲兹克斯喵 の blog",
+          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
+          "verified_at": null
+        },
+        {
+          "name": "菲兹克斯喵 at Bangumi",
+          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
+          "verified_at": null
+        }
+      ],
+      "theme": "programmer-socks-auto.css",
+      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
+      "enable_rss": true,
+      "hide_collections": true,
+      "group": false
+    },
+    "media_attachments": [],
+    "mentions": [],
+    "tags": [],
+    "emojis": [],
+    "card": null,
+    "poll": null,
+    "text": "朝闻道，昼闻道，暮闻道，夜闻道。今日闻五道，明日闻十道，然后得一夕安寝。起视四境，而道又至矣。\n\n(↑并非原创，仅仅借用来作为某种感慨)",
+    "content_type": "text/markdown",
+    "interaction_policy": {
+      "can_favourite": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reply": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reblog": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      }
+    }
+  },
+  {
+    "id": "01M9FTXDM5PSRVYGWXA2JACW1H",
+    "created_at": "2026-12-10T11:20:15.239Z",
+    "edited_at": null,
+    "in_reply_to_id": "01M9CP09YVN5SNAAHKJDG0QRMV",
+    "in_reply_to_account_id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
+    "sensitive": false,
+    "spoiler_text": "",
+    "visibility": "public",
+    "language": "zh",
+    "uri": "https://scg.owu.one/users/physnya/statuses/01M9FTXDM5PSRVYGWXA2JACW1H",
+    "url": "https://scg.owu.one/@physnya/statuses/01M9FTXDM5PSRVYGWXA2JACW1H",
+    "replies_count": 0,
+    "reblogs_count": 0,
+    "favourites_count": 0,
+    "favourited": false,
+    "reblogged": false,
+    "muted": false,
+    "bookmarked": false,
+    "pinned": false,
+    "content": "<p>update：</p><p>今天组会导师要我换一个源. 新的源是 SNe Type Ia，做偏振光谱分析. 其实这项工作要比之前纯通过 light curve 做拟合要难不少... 毕竟偏振相关并没有那么多现成的代码可以用，属于一个需要自己摸索的课题.</p><p>还有 10 天交海报，我会赢吗</p>",
+    "reblog": null,
+    "application": {
+      "name": "Elk (canary)",
+      "website": "https://fedora.tail2d99f9.ts.net:5314"
+    },
+    "account": {
+      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
+      "username": "physnya",
+      "acct": "physnya",
+      "display_name": "physnya (质量流相撞的爆闪",
+      "locked": true,
+      "discoverable": true,
+      "indexable": false,
+      "noindex": true,
+      "bot": false,
+      "created_at": "2024-11-30T09:45:34.108Z",
+      "note": "<p>05 后，在读大学，物理系</p>",
+      "url": "https://scg.owu.one/@physnya",
+      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
+      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
+      "avatar_description": "夏目アンアン — 魔女化",
+      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
+      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
+      "followers_count": 22,
+      "following_count": 12,
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
+      "emojis": [],
+      "fields": [
+        {
+          "name": "菲兹克斯喵 の blog",
+          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
+          "verified_at": null
+        },
+        {
+          "name": "菲兹克斯喵 at Bangumi",
+          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
+          "verified_at": null
+        }
+      ],
+      "theme": "programmer-socks-auto.css",
+      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
+      "enable_rss": true,
+      "hide_collections": true,
+      "group": false
+    },
+    "media_attachments": [],
+    "mentions": [],
+    "tags": [],
+    "emojis": [],
+    "card": null,
+    "poll": null,
+    "text": "update：\n\n今天组会导师要我换一个源. 新的源是 SNe Type Ia，做偏振光谱分析. 其实这项工作要比之前纯通过 light curve 做拟合要难不少... 毕竟偏振相关并没有那么多现成的代码可以用，属于一个需要自己摸索的课题.\n\n还有 10 天交海报，我会赢吗",
+    "content_type": "text/markdown",
+    "interaction_policy": {
+      "can_favourite": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reply": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reblog": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      }
+    }
+  },
+  {
+    "id": "01M9CP09YVN5SNAAHKJDG0QRMV",
+    "created_at": "2026-12-09T05:56:43.611Z",
+    "edited_at": null,
+    "in_reply_to_id": null,
+    "in_reply_to_account_id": null,
+    "sensitive": false,
+    "spoiler_text": "",
+    "visibility": "public",
+    "language": "zh",
+    "uri": "https://scg.owu.one/users/physnya/statuses/01M9CP09YVN5SNAAHKJDG0QRMV",
+    "url": "https://scg.owu.one/@physnya/statuses/01M9CP09YVN5SNAAHKJDG0QRMV",
+    "replies_count": 1,
+    "reblogs_count": 0,
+    "favourites_count": 0,
+    "favourited": false,
+    "reblogged": false,
+    "muted": false,
+    "bookmarked": false,
+    "pinned": true,
+    "content": "<p>开一个串同步一下自己的一些进度. 这里所说同步是和我自己的 bangumi 小组里发的内容同步.</p><p>下面是 12.07 的内容：</p><p>明天下午去 K 所跟老师汇报一下结果. 姑且是按照她之前给的建议重新检查了一下代码，发现我之前的拟合模型非常拉胯，赶紧换成了她给我的论文里面那种模型. 同时删掉了 ZTF/ATLAS 以外的数据集，拟合完之后的光变曲线瞬间好了不少. 但是仍然有下面几个问题：</p><ol><li>有 23 个源找不到红移数据，其中 22 个是因为在 TNS 上面没有找到可用的红移数据，剩下一个是有坐标冲突，在 TNS 和我们这边的数据对比的时候发现有两个 AT 源能和这个源对上，但是这两个源红移差得比较大.</li><li>成功拟合的源里面，有很多光变曲线的上升阶段缺少数据，所以根本拿不到我们想要的那一部分结果 (我们想要的是上升阶段的 bump)，这件事情看起来是无法解决的，只能优化一下统计算法.</li><li>即使某个源没有出现上述两种情况，它的拟合光变曲线也是千奇百怪：大多数都是不同波段的峰值与 bump 互相不重叠，或者是有的波段有 bump 有的波段没有. 不过我觉得这算是比较好解释的部分，因为 TDE 不同波段的光变很有可能取决于 precursor，precursor 的成分或许能够解释这个现象.</li><li>尝试画了一个散点图想看一看 bump-peak 时间差与 bump-peak 流量差之间有没有什么关系，但是事实上完全没有找到任何关联. 现在有点懵.</li></ol><p>加上其实我并没有完全弄明白 GPT 写的东西里面是具体如何判定一个东西是 bump 的，所以还得拷打它一会.</p>",
+    "reblog": null,
+    "application": {
+      "name": "Elk (canary)",
+      "website": "https://fedora.tail2d99f9.ts.net:5314"
+    },
+    "account": {
+      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
+      "username": "physnya",
+      "acct": "physnya",
+      "display_name": "physnya (质量流相撞的爆闪",
+      "locked": true,
+      "discoverable": true,
+      "indexable": false,
+      "noindex": true,
+      "bot": false,
+      "created_at": "2024-11-30T09:45:34.108Z",
+      "note": "<p>05 后，在读大学，物理系</p>",
+      "url": "https://scg.owu.one/@physnya",
+      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
+      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
+      "avatar_description": "夏目アンアン — 魔女化",
+      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
+      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
+      "followers_count": 22,
+      "following_count": 12,
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
+      "emojis": [],
+      "fields": [
+        {
+          "name": "菲兹克斯喵 の blog",
+          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
+          "verified_at": null
+        },
+        {
+          "name": "菲兹克斯喵 at Bangumi",
+          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
+          "verified_at": null
+        }
+      ],
+      "theme": "programmer-socks-auto.css",
+      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
+      "enable_rss": true,
+      "hide_collections": true,
+      "group": false
+    },
+    "media_attachments": [],
+    "mentions": [],
+    "tags": [],
+    "emojis": [],
+    "card": null,
+    "poll": null,
+    "text": "开一个串同步一下自己的一些进度. 这里所说同步是和我自己的 bangumi 小组里发的内容同步.\n\n下面是 12.07 的内容：\n\n明天下午去 K 所跟老师汇报一下结果. 姑且是按照她之前给的建议重新检查了一下代码，发现我之前的拟合模型非常拉胯，赶紧换成了她给我的论文里面那种模型. 同时删掉了 ZTF/ATLAS 以外的数据集，拟合完之后的光变曲线瞬间好了不少. 但是仍然有下面几个问题：\n1. 有 23 个源找不到红移数据，其中 22 个是因为在 TNS 上面没有找到可用的红移数据，剩下一个是有坐标冲突，在 TNS 和我们这边的数据对比的时候发现有两个 AT 源能和这个源对上，但是这两个源红移差得比较大.\n2. 成功拟合的源里面，有很多光变曲线的上升阶段缺少数据，所以根本拿不到我们想要的那一部分结果 (我们想要的是上升阶段的 bump)，这件事情看起来是无法解决的，只能优化一下统计算法.\n3. 即使某个源没有出现上述两种情况，它的拟合光变曲线也是千奇百怪：大多数都是不同波段的峰值与 bump 互相不重叠，或者是有的波段有 bump 有的波段没有. 不过我觉得这算是比较好解释的部分，因为 TDE 不同波段的光变很有可能取决于 precursor，precursor 的成分或许能够解释这个现象.\n4. 尝试画了一个散点图想看一看 bump-peak 时间差与 bump-peak 流量差之间有没有什么关系，但是事实上完全没有找到任何关联. 现在有点懵.\n\n加上其实我并没有完全弄明白 GPT 写的东西里面是具体如何判定一个东西是 bump 的，所以还得拷打它一会.",
+    "content_type": "text/markdown",
+    "interaction_policy": {
+      "can_favourite": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reply": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reblog": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      }
+    }
+  },
+  {
+    "id": "01M9CNX2NPQ9DA532WTY0BZCBQ",
+    "created_at": "2026-12-09T05:54:57.846Z",
+    "edited_at": null,
+    "in_reply_to_id": null,
+    "in_reply_to_account_id": null,
+    "sensitive": false,
+    "spoiler_text": "",
+    "visibility": "public",
+    "language": "zh",
+    "uri": "https://scg.owu.one/users/physnya/statuses/01M9CNX2NPQ9DA532WTY0BZCBQ",
+    "url": "https://scg.owu.one/@physnya/statuses/01M9CNX2NPQ9DA532WTY0BZCBQ",
+    "replies_count": 0,
+    "reblogs_count": 0,
+    "favourites_count": 0,
+    "favourited": false,
+    "reblogged": false,
+    "muted": false,
+    "bookmarked": false,
+    "pinned": true,
+    "content": "<p>把括号后面的东西换了一下.</p><p>来源是最近做的工作：TDE 中会有质量流绕着黑洞转，在走过一个闭合的轨迹之后质量流会撞到自己的尾巴，我们称之为 Stream Collision Shock...</p>",
+    "reblog": null,
+    "application": {
+      "name": "Elk (canary)",
+      "website": "https://fedora.tail2d99f9.ts.net:5314"
+    },
+    "account": {
+      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
+      "username": "physnya",
+      "acct": "physnya",
+      "display_name": "physnya (质量流相撞的爆闪",
+      "locked": true,
+      "discoverable": true,
+      "indexable": false,
+      "noindex": true,
+      "bot": false,
+      "created_at": "2024-11-30T09:45:34.108Z",
+      "note": "<p>05 后，在读大学，物理系</p>",
+      "url": "https://scg.owu.one/@physnya",
+      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
+      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
+      "avatar_description": "夏目アンアン — 魔女化",
+      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
+      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
+      "followers_count": 22,
+      "following_count": 12,
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
+      "emojis": [],
+      "fields": [
+        {
+          "name": "菲兹克斯喵 の blog",
+          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
+          "verified_at": null
+        },
+        {
+          "name": "菲兹克斯喵 at Bangumi",
+          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
+          "verified_at": null
+        }
+      ],
+      "theme": "programmer-socks-auto.css",
+      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
+      "enable_rss": true,
+      "hide_collections": true,
+      "group": false
+    },
+    "media_attachments": [],
+    "mentions": [],
+    "tags": [],
+    "emojis": [],
+    "card": null,
+    "poll": null,
+    "text": "把括号后面的东西换了一下.\n\n来源是最近做的工作：TDE 中会有质量流绕着黑洞转，在走过一个闭合的轨迹之后质量流会撞到自己的尾巴，我们称之为 Stream Collision Shock...",
+    "content_type": "text/markdown",
+    "interaction_policy": {
+      "can_favourite": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reply": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reblog": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      }
+    }
+  },
+  {
+    "id": "01M8K5JTM5211ACPTDAJF1AA1F",
+    "created_at": "2026-11-29T08:08:43.909Z",
+    "edited_at": null,
+    "in_reply_to_id": null,
+    "in_reply_to_account_id": null,
+    "sensitive": false,
+    "spoiler_text": "",
+    "visibility": "public",
+    "language": "zh",
+    "uri": "https://scg.owu.one/users/physnya/statuses/01M8K5JTM5211ACPTDAJF1AA1F",
+    "url": "https://scg.owu.one/@physnya/statuses/01M8K5JTM5211ACPTDAJF1AA1F",
+    "replies_count": 0,
+    "reblogs_count": 0,
+    "favourites_count": 0,
+    "favourited": false,
+    "reblogged": false,
+    "muted": false,
+    "bookmarked": false,
+    "pinned": false,
+    "content": "<p>发现从去年开始我就习惯了在后台放一个视频 / 音乐然后开始干活这种状态. 其实我也不知道我的效率是不是因此得到了提升. 算不算是一种消耗自己无法集中的注意力？</p>",
+    "reblog": null,
+    "application": {
+      "name": "Elk (canary)",
+      "website": "https://fedora.tail2d99f9.ts.net:5314"
+    },
+    "account": {
+      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
+      "username": "physnya",
+      "acct": "physnya",
+      "display_name": "physnya (质量流相撞的爆闪",
+      "locked": true,
+      "discoverable": true,
+      "indexable": false,
+      "noindex": true,
+      "bot": false,
+      "created_at": "2024-11-30T09:45:34.108Z",
+      "note": "<p>05 后，在读大学，物理系</p>",
+      "url": "https://scg.owu.one/@physnya",
+      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
+      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
+      "avatar_description": "夏目アンアン — 魔女化",
+      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
+      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
+      "followers_count": 22,
+      "following_count": 12,
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
+      "emojis": [],
+      "fields": [
+        {
+          "name": "菲兹克斯喵 の blog",
+          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
+          "verified_at": null
+        },
+        {
+          "name": "菲兹克斯喵 at Bangumi",
+          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
+          "verified_at": null
+        }
+      ],
+      "theme": "programmer-socks-auto.css",
+      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
+      "enable_rss": true,
+      "hide_collections": true,
+      "group": false
+    },
+    "media_attachments": [],
+    "mentions": [],
+    "tags": [],
+    "emojis": [],
+    "card": null,
+    "poll": null,
+    "text": "发现从去年开始我就习惯了在后台放一个视频 / 音乐然后开始干活这种状态. 其实我也不知道我的效率是不是因此得到了提升. 算不算是一种消耗自己无法集中的注意力？",
+    "content_type": "text/markdown",
+    "interaction_policy": {
+      "can_favourite": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reply": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reblog": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      }
+    }
+  },
+  {
+    "id": "01M88WN15DFD66WSC45AR7ZXTX",
+    "created_at": "2026-11-25T08:20:14.638Z",
+    "edited_at": null,
+    "in_reply_to_id": null,
+    "in_reply_to_account_id": null,
+    "sensitive": false,
+    "spoiler_text": "",
+    "visibility": "public",
+    "language": "zh",
+    "uri": "https://scg.owu.one/users/physnya/statuses/01M88WN15DFD66WSC45AR7ZXTX",
+    "url": "https://scg.owu.one/@physnya/statuses/01M88WN15DFD66WSC45AR7ZXTX",
+    "replies_count": 0,
+    "reblogs_count": 0,
+    "favourites_count": 0,
+    "favourited": false,
+    "reblogged": false,
+    "muted": false,
+    "bookmarked": false,
+    "pinned": false,
+    "content": "<p>正在艰难入门 TDE 中...</p>",
+    "reblog": null,
+    "application": {
+      "name": "Elk (canary)",
+      "website": "https://fedora.tail2d99f9.ts.net:5314"
+    },
+    "account": {
+      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
+      "username": "physnya",
+      "acct": "physnya",
+      "display_name": "physnya (质量流相撞的爆闪",
+      "locked": true,
+      "discoverable": true,
+      "indexable": false,
+      "noindex": true,
+      "bot": false,
+      "created_at": "2024-11-30T09:45:34.108Z",
+      "note": "<p>05 后，在读大学，物理系</p>",
+      "url": "https://scg.owu.one/@physnya",
+      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
+      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
+      "avatar_description": "夏目アンアン — 魔女化",
+      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
+      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
+      "followers_count": 22,
+      "following_count": 12,
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
+      "emojis": [],
+      "fields": [
+        {
+          "name": "菲兹克斯喵 の blog",
+          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
+          "verified_at": null
+        },
+        {
+          "name": "菲兹克斯喵 at Bangumi",
+          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
+          "verified_at": null
+        }
+      ],
+      "theme": "programmer-socks-auto.css",
+      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
+      "enable_rss": true,
+      "hide_collections": true,
+      "group": false
+    },
+    "media_attachments": [],
+    "mentions": [],
+    "tags": [],
+    "emojis": [],
+    "card": null,
+    "poll": null,
+    "text": "正在艰难入门 TDE 中...",
+    "content_type": "text/markdown",
+    "interaction_policy": {
+      "can_favourite": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reply": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reblog": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      }
+    }
+  },
+  {
     "id": "01M802K0K2Z6D02HVAPH6A4VSE",
     "created_at": "2026-11-21T22:10:50.082Z",
     "edited_at": null,
@@ -29,7 +736,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -47,8 +754,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -130,7 +837,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -148,8 +855,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -231,7 +938,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -249,8 +956,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -332,7 +1039,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -350,8 +1057,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -433,7 +1140,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -451,8 +1158,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -534,7 +1241,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -552,8 +1259,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -635,7 +1342,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -653,8 +1360,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -736,7 +1443,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -754,8 +1461,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -826,7 +1533,7 @@
     "reblogged": false,
     "muted": false,
     "bookmarked": false,
-    "pinned": true,
+    "pinned": false,
     "content": "<p>括号一般是用来表达当前的心情的.<br><br>比如现在: 复活...<br><br>&lt;s>其实是因为开学了.&lt;/s></p>",
     "reblog": null,
     "application": {
@@ -837,7 +1544,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -855,8 +1562,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -938,7 +1645,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -956,8 +1663,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -1039,7 +1746,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -1057,8 +1764,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -1140,7 +1847,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -1158,8 +1865,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -1241,7 +1948,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -1259,8 +1966,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -1342,7 +2049,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -1360,8 +2067,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -1443,7 +2150,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -1461,8 +2168,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -1544,7 +2251,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -1562,8 +2269,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -1645,7 +2352,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -1663,8 +2370,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -1746,7 +2453,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -1764,8 +2471,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -1852,7 +2559,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -1870,8 +2577,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -1953,7 +2660,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -1971,8 +2678,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -2142,7 +2849,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -2160,8 +2867,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -2243,7 +2950,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -2261,8 +2968,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -2344,7 +3051,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -2362,8 +3069,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -2445,7 +3152,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -2463,8 +3170,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -2546,7 +3253,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -2564,8 +3271,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -2647,7 +3354,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -2665,8 +3372,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -2748,7 +3455,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -2766,8 +3473,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -2849,7 +3556,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -2867,8 +3574,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -2955,7 +3662,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -2973,8 +3680,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -3056,7 +3763,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -3074,8 +3781,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -3157,7 +3864,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -3175,8 +3882,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -3258,7 +3965,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -3276,8 +3983,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -3359,7 +4066,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -3377,8 +4084,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -3460,7 +4167,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -3478,8 +4185,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -3561,7 +4268,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -3579,8 +4286,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -3662,7 +4369,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -3680,8 +4387,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -3763,7 +4470,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -3781,8 +4488,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -3864,7 +4571,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -3882,8 +4589,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -3965,7 +4672,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -3983,8 +4690,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -4066,7 +4773,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -4084,8 +4791,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -4167,7 +4874,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -4185,8 +4892,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -4268,7 +4975,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -4286,8 +4993,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -4369,7 +5076,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -4387,8 +5094,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -4470,7 +5177,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -4488,8 +5195,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -4571,7 +5278,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -4589,8 +5296,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -4672,7 +5379,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -4690,8 +5397,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -4773,7 +5480,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -4791,8 +5498,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -4991,7 +5698,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -5009,8 +5716,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -5100,7 +5807,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -5118,8 +5825,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -5201,7 +5908,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -5219,8 +5926,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -5302,7 +6009,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -5320,8 +6027,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -5403,7 +6110,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -5421,8 +6128,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -5504,7 +6211,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -5522,8 +6229,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -5605,7 +6312,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -5623,8 +6330,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -5706,7 +6413,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -5724,8 +6431,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -5807,7 +6514,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -5825,8 +6532,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -5908,7 +6615,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -5926,8 +6633,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -6009,7 +6716,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -6027,8 +6734,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -6140,7 +6847,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -6158,8 +6865,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -6241,7 +6948,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -6259,8 +6966,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -6342,7 +7049,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -6360,8 +7067,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -6443,7 +7150,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -6461,8 +7168,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -6603,7 +7310,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -6621,8 +7328,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -6704,7 +7411,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -6722,8 +7429,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -6805,7 +7512,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -6823,8 +7530,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -7168,7 +7875,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -7186,8 +7893,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -7299,7 +8006,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -7317,8 +8024,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -7408,7 +8115,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -7426,8 +8133,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -7509,7 +8216,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -7527,8 +8234,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -7727,7 +8434,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -7745,8 +8452,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -7828,7 +8535,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -7846,8 +8553,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -7929,7 +8636,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -7947,8 +8654,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -8030,7 +8737,7 @@
       "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
       "username": "physnya",
       "acct": "physnya",
-      "display_name": "physnya (复活...",
+      "display_name": "physnya (质量流相撞的爆闪",
       "locked": true,
       "discoverable": true,
       "indexable": false,
@@ -8048,8 +8755,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
+      "statuses_count": 177,
+      "last_status_at": "2026-12-10",
       "emojis": [],
       "fields": [
         {
@@ -8076,721 +8783,6 @@
     "card": null,
     "poll": null,
     "text": "不是，卡米那你怎么似了啊😧\n\n这推动主角成长的手法疑似有点…",
-    "content_type": "text/markdown",
-    "interaction_policy": {
-      "can_favourite": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reply": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reblog": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      }
-    }
-  },
-  {
-    "id": "01K5K3DRBWDMV9PGS08RQJH9JQ",
-    "created_at": "2025-09-20T08:21:36.764Z",
-    "edited_at": null,
-    "in_reply_to_id": null,
-    "in_reply_to_account_id": null,
-    "sensitive": false,
-    "spoiler_text": "",
-    "visibility": "public",
-    "language": "zh-Hans",
-    "uri": "https://scg.owu.one/users/physnya/statuses/01K5K3DRBWDMV9PGS08RQJH9JQ",
-    "url": "https://scg.owu.one/@physnya/statuses/01K5K3DRBWDMV9PGS08RQJH9JQ",
-    "replies_count": 0,
-    "reblogs_count": 0,
-    "favourites_count": 1,
-    "favourited": false,
-    "reblogged": false,
-    "muted": false,
-    "bookmarked": false,
-    "pinned": false,
-    "content": "<p>看天元突破<br>这种爽的东西以前真没看过，上一次或许是超炮或者 bleach 了</p>",
-    "reblog": null,
-    "application": {
-      "name": "IceCubesApp",
-      "website": "https://github.com/Dimillian/IceCubesApp"
-    },
-    "account": {
-      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
-      "username": "physnya",
-      "acct": "physnya",
-      "display_name": "physnya (复活...",
-      "locked": true,
-      "discoverable": true,
-      "indexable": false,
-      "noindex": true,
-      "bot": false,
-      "created_at": "2024-11-30T09:45:34.108Z",
-      "note": "<p>05 后，在读大学，物理系</p>",
-      "url": "https://scg.owu.one/@physnya",
-      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
-      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
-      "avatar_description": "夏目アンアン — 魔女化",
-      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
-      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
-      "followers_count": 22,
-      "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
-      "emojis": [],
-      "fields": [
-        {
-          "name": "菲兹克斯喵 の blog",
-          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
-          "verified_at": null
-        },
-        {
-          "name": "菲兹克斯喵 at Bangumi",
-          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
-          "verified_at": null
-        }
-      ],
-      "theme": "programmer-socks-auto.css",
-      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
-      "enable_rss": true,
-      "hide_collections": true,
-      "group": false
-    },
-    "media_attachments": [],
-    "mentions": [],
-    "tags": [],
-    "emojis": [],
-    "card": null,
-    "poll": null,
-    "text": "看天元突破\n这种爽的东西以前真没看过，上一次或许是超炮或者 bleach 了",
-    "content_type": "text/markdown",
-    "interaction_policy": {
-      "can_favourite": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reply": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reblog": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      }
-    }
-  },
-  {
-    "id": "01K5C4JZYXY1CEJK01F2C2RNEW",
-    "created_at": "2025-09-17T15:27:15.933Z",
-    "edited_at": null,
-    "in_reply_to_id": null,
-    "in_reply_to_account_id": null,
-    "sensitive": false,
-    "spoiler_text": "",
-    "visibility": "public",
-    "language": "zh-Hans",
-    "uri": "https://scg.owu.one/users/physnya/statuses/01K5C4JZYXY1CEJK01F2C2RNEW",
-    "url": "https://scg.owu.one/@physnya/statuses/01K5C4JZYXY1CEJK01F2C2RNEW",
-    "replies_count": 0,
-    "reblogs_count": 0,
-    "favourites_count": 0,
-    "favourited": false,
-    "reblogged": false,
-    "muted": false,
-    "bookmarked": false,
-    "pinned": false,
-    "content": "<p>舍友在宿舍聊天，说到今天和老师吃饭，老师夸了另一个舍友很有物理直觉.</p><p>果然似乎根本对我没印象，而且我那门课绩点也一般般，明明是一门很基础的课罢了…而且想起别人这么积极地找 seminar 导师啥的，我还在这里想着要不要退掉那门推荐 seminar 导师的课，很大的落差感.</p><p>加上今天从各种老师那里听到的都是「啊保研越来越难了」「啊出国越来越难了」就越发感觉自己不可能有机会，而我还抱着天真的幻想在这里愉快地看我的教材.</p><p>（话说怎么一上这个号就开始发 emo 的言论，是被这里的氛围影响了？</p><p>这学期选课也挺怪的，我是真的想退掉那门英语课，但是完全没办法找到替代</p>",
-    "reblog": null,
-    "application": {
-      "name": "IceCubesApp",
-      "website": "https://github.com/Dimillian/IceCubesApp"
-    },
-    "account": {
-      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
-      "username": "physnya",
-      "acct": "physnya",
-      "display_name": "physnya (复活...",
-      "locked": true,
-      "discoverable": true,
-      "indexable": false,
-      "noindex": true,
-      "bot": false,
-      "created_at": "2024-11-30T09:45:34.108Z",
-      "note": "<p>05 后，在读大学，物理系</p>",
-      "url": "https://scg.owu.one/@physnya",
-      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
-      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
-      "avatar_description": "夏目アンアン — 魔女化",
-      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
-      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
-      "followers_count": 22,
-      "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
-      "emojis": [],
-      "fields": [
-        {
-          "name": "菲兹克斯喵 の blog",
-          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
-          "verified_at": null
-        },
-        {
-          "name": "菲兹克斯喵 at Bangumi",
-          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
-          "verified_at": null
-        }
-      ],
-      "theme": "programmer-socks-auto.css",
-      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
-      "enable_rss": true,
-      "hide_collections": true,
-      "group": false
-    },
-    "media_attachments": [],
-    "mentions": [],
-    "tags": [],
-    "emojis": [],
-    "card": null,
-    "poll": null,
-    "text": "舍友在宿舍聊天，说到今天和老师吃饭，老师夸了另一个舍友很有物理直觉.\n\n果然似乎根本对我没印象，而且我那门课绩点也一般般，明明是一门很基础的课罢了…而且想起别人这么积极地找 seminar 导师啥的，我还在这里想着要不要退掉那门推荐 seminar 导师的课，很大的落差感.\n\n加上今天从各种老师那里听到的都是「啊保研越来越难了」「啊出国越来越难了」就越发感觉自己不可能有机会，而我还抱着天真的幻想在这里愉快地看我的教材.\n\n（话说怎么一上这个号就开始发 emo 的言论，是被这里的氛围影响了？\n\n这学期选课也挺怪的，我是真的想退掉那门英语课，但是完全没办法找到替代",
-    "content_type": "text/markdown",
-    "interaction_policy": {
-      "can_favourite": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reply": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reblog": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      }
-    }
-  },
-  {
-    "id": "01K5B2CR3BT616Y1YCND60PZ5H",
-    "created_at": "2025-09-17T05:29:39.692Z",
-    "edited_at": null,
-    "in_reply_to_id": null,
-    "in_reply_to_account_id": null,
-    "sensitive": false,
-    "spoiler_text": "",
-    "visibility": "public",
-    "language": "zh-Hans",
-    "uri": "https://scg.owu.one/users/physnya/statuses/01K5B2CR3BT616Y1YCND60PZ5H",
-    "url": "https://scg.owu.one/@physnya/statuses/01K5B2CR3BT616Y1YCND60PZ5H",
-    "replies_count": 0,
-    "reblogs_count": 0,
-    "favourites_count": 0,
-    "favourited": false,
-    "reblogged": false,
-    "muted": false,
-    "bookmarked": false,
-    "pinned": false,
-    "content": "<p>感觉这物理前沿讲座也是没啥意思啊…是不是要退课了</p>",
-    "reblog": null,
-    "application": {
-      "name": "IceCubesApp",
-      "website": "https://github.com/Dimillian/IceCubesApp"
-    },
-    "account": {
-      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
-      "username": "physnya",
-      "acct": "physnya",
-      "display_name": "physnya (复活...",
-      "locked": true,
-      "discoverable": true,
-      "indexable": false,
-      "noindex": true,
-      "bot": false,
-      "created_at": "2024-11-30T09:45:34.108Z",
-      "note": "<p>05 后，在读大学，物理系</p>",
-      "url": "https://scg.owu.one/@physnya",
-      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
-      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
-      "avatar_description": "夏目アンアン — 魔女化",
-      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
-      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
-      "followers_count": 22,
-      "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
-      "emojis": [],
-      "fields": [
-        {
-          "name": "菲兹克斯喵 の blog",
-          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
-          "verified_at": null
-        },
-        {
-          "name": "菲兹克斯喵 at Bangumi",
-          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
-          "verified_at": null
-        }
-      ],
-      "theme": "programmer-socks-auto.css",
-      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
-      "enable_rss": true,
-      "hide_collections": true,
-      "group": false
-    },
-    "media_attachments": [],
-    "mentions": [],
-    "tags": [],
-    "emojis": [],
-    "card": null,
-    "poll": null,
-    "text": "感觉这物理前沿讲座也是没啥意思啊…是不是要退课了",
-    "content_type": "text/markdown",
-    "interaction_policy": {
-      "can_favourite": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reply": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reblog": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      }
-    }
-  },
-  {
-    "id": "01K589S74CQVBKZ7Y5X0N6RWF5",
-    "created_at": "2025-09-16T03:41:05.036Z",
-    "edited_at": null,
-    "in_reply_to_id": null,
-    "in_reply_to_account_id": null,
-    "sensitive": false,
-    "spoiler_text": "",
-    "visibility": "public",
-    "language": "zh",
-    "uri": "https://scg.owu.one/users/physnya/statuses/01K589S74CQVBKZ7Y5X0N6RWF5",
-    "url": "https://scg.owu.one/@physnya/statuses/01K589S74CQVBKZ7Y5X0N6RWF5",
-    "replies_count": 0,
-    "reblogs_count": 0,
-    "favourites_count": 0,
-    "favourited": false,
-    "reblogged": false,
-    "muted": false,
-    "bookmarked": false,
-    "pinned": false,
-    "content": "<p>电动力学第一节课有点简单过头了，开始担心记笔记的必要性</p>",
-    "reblog": null,
-    "application": {
-      "name": "Phanpy",
-      "website": "https://phanpy.social"
-    },
-    "account": {
-      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
-      "username": "physnya",
-      "acct": "physnya",
-      "display_name": "physnya (复活...",
-      "locked": true,
-      "discoverable": true,
-      "indexable": false,
-      "noindex": true,
-      "bot": false,
-      "created_at": "2024-11-30T09:45:34.108Z",
-      "note": "<p>05 后，在读大学，物理系</p>",
-      "url": "https://scg.owu.one/@physnya",
-      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
-      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
-      "avatar_description": "夏目アンアン — 魔女化",
-      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
-      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
-      "followers_count": 22,
-      "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
-      "emojis": [],
-      "fields": [
-        {
-          "name": "菲兹克斯喵 の blog",
-          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
-          "verified_at": null
-        },
-        {
-          "name": "菲兹克斯喵 at Bangumi",
-          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
-          "verified_at": null
-        }
-      ],
-      "theme": "programmer-socks-auto.css",
-      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
-      "enable_rss": true,
-      "hide_collections": true,
-      "group": false
-    },
-    "media_attachments": [],
-    "mentions": [],
-    "tags": [],
-    "emojis": [],
-    "card": null,
-    "poll": null,
-    "text": "电动力学第一节课有点简单过头了，开始担心记笔记的必要性",
-    "content_type": "text/markdown",
-    "interaction_policy": {
-      "can_favourite": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reply": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reblog": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      }
-    }
-  },
-  {
-    "id": "01K519YPAP5PWB847QJ4YSNC9H",
-    "created_at": "2025-09-13T10:29:23.416Z",
-    "edited_at": null,
-    "in_reply_to_id": null,
-    "in_reply_to_account_id": null,
-    "sensitive": false,
-    "spoiler_text": "",
-    "visibility": "public",
-    "language": "zh",
-    "uri": "https://scg.owu.one/users/physnya/statuses/01K519YPAP5PWB847QJ4YSNC9H",
-    "url": "https://scg.owu.one/@physnya/statuses/01K519YPAP5PWB847QJ4YSNC9H",
-    "replies_count": 0,
-    "reblogs_count": 0,
-    "favourites_count": 1,
-    "favourited": false,
-    "reblogged": false,
-    "muted": false,
-    "bookmarked": false,
-    "pinned": false,
-    "content": "<p>悲伤地发现不管是 Mac 还是 Win，用 typora 写数学公式含量极高的笔记，到万字以上之后都会有卡顿... 我开始以为是电脑性能的问题，没想到是 typora 的问题 qwq</p>",
-    "reblog": null,
-    "application": {
-      "name": "Phanpy",
-      "website": "https://phanpy.social"
-    },
-    "account": {
-      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
-      "username": "physnya",
-      "acct": "physnya",
-      "display_name": "physnya (复活...",
-      "locked": true,
-      "discoverable": true,
-      "indexable": false,
-      "noindex": true,
-      "bot": false,
-      "created_at": "2024-11-30T09:45:34.108Z",
-      "note": "<p>05 后，在读大学，物理系</p>",
-      "url": "https://scg.owu.one/@physnya",
-      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
-      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
-      "avatar_description": "夏目アンアン — 魔女化",
-      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
-      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
-      "followers_count": 22,
-      "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
-      "emojis": [],
-      "fields": [
-        {
-          "name": "菲兹克斯喵 の blog",
-          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
-          "verified_at": null
-        },
-        {
-          "name": "菲兹克斯喵 at Bangumi",
-          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
-          "verified_at": null
-        }
-      ],
-      "theme": "programmer-socks-auto.css",
-      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
-      "enable_rss": true,
-      "hide_collections": true,
-      "group": false
-    },
-    "media_attachments": [],
-    "mentions": [],
-    "tags": [],
-    "emojis": [],
-    "card": null,
-    "poll": null,
-    "text": "悲伤地发现不管是 Mac 还是 Win，用 typora 写数学公式含量极高的笔记，到万字以上之后都会有卡顿... 我开始以为是电脑性能的问题，没想到是 typora 的问题 qwq",
-    "content_type": "text/markdown",
-    "interaction_policy": {
-      "can_favourite": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reply": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reblog": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      }
-    }
-  },
-  {
-    "id": "01K4WTNDJE19QR5FFQ7JTW30GF",
-    "created_at": "2025-09-11T16:45:13.167Z",
-    "edited_at": null,
-    "in_reply_to_id": null,
-    "in_reply_to_account_id": null,
-    "sensitive": false,
-    "spoiler_text": "",
-    "visibility": "public",
-    "language": "zh",
-    "uri": "https://scg.owu.one/users/physnya/statuses/01K4WTNDJE19QR5FFQ7JTW30GF",
-    "url": "https://scg.owu.one/@physnya/statuses/01K4WTNDJE19QR5FFQ7JTW30GF",
-    "replies_count": 0,
-    "reblogs_count": 0,
-    "favourites_count": 3,
-    "favourited": true,
-    "reblogged": false,
-    "muted": false,
-    "bookmarked": false,
-    "pinned": false,
-    "content": "<p>看教材看不懂了于是上网查有没有相关的解答，在知乎上看到一个人发了一些有关的文章，点进主页一看现在在 Caltech 读博，然后之前发的大一看过的书，完全超出我现在的水平.</p><p>突然有一下精神很恍惚：第一反应是「我靠他怎么这么强」，第二反应是「我靠我怎么这么菜」，然后开始 emo. 感觉确实如此啊，效率一直低，今天水群看到别人说在老师办公室讨论 project，但是我现在连方向都没有；舍友在宿舍里看 QFT，我还卡在 GR 的入门这里过不去. 进度好慢，精神状况也堪忧，不知道要怎么办才好了.</p><p>nvpy 明天到学校，想说见个面来着，结果今天又状态这么差，估计又要三四点睡觉吧... 每天也不知道自己在忙什么，说是说「哎呀要接受自己在短时间内『一事无成』」，结果到头来纯粹是自己哪哪不行的说辞.</p><p>好像不知道从什么时候开始我已经害怕做出改变了. 茫然. 我要干什么？</p>",
-    "reblog": null,
-    "application": {
-      "name": "Phanpy",
-      "website": "https://phanpy.social"
-    },
-    "account": {
-      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
-      "username": "physnya",
-      "acct": "physnya",
-      "display_name": "physnya (复活...",
-      "locked": true,
-      "discoverable": true,
-      "indexable": false,
-      "noindex": true,
-      "bot": false,
-      "created_at": "2024-11-30T09:45:34.108Z",
-      "note": "<p>05 后，在读大学，物理系</p>",
-      "url": "https://scg.owu.one/@physnya",
-      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
-      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
-      "avatar_description": "夏目アンアン — 魔女化",
-      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
-      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
-      "followers_count": 22,
-      "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
-      "emojis": [],
-      "fields": [
-        {
-          "name": "菲兹克斯喵 の blog",
-          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
-          "verified_at": null
-        },
-        {
-          "name": "菲兹克斯喵 at Bangumi",
-          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
-          "verified_at": null
-        }
-      ],
-      "theme": "programmer-socks-auto.css",
-      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
-      "enable_rss": true,
-      "hide_collections": true,
-      "group": false
-    },
-    "media_attachments": [],
-    "mentions": [],
-    "tags": [],
-    "emojis": [],
-    "card": null,
-    "poll": null,
-    "text": "看教材看不懂了于是上网查有没有相关的解答，在知乎上看到一个人发了一些有关的文章，点进主页一看现在在 Caltech 读博，然后之前发的大一看过的书，完全超出我现在的水平.\n\n突然有一下精神很恍惚：第一反应是「我靠他怎么这么强」，第二反应是「我靠我怎么这么菜」，然后开始 emo. 感觉确实如此啊，效率一直低，今天水群看到别人说在老师办公室讨论 project，但是我现在连方向都没有；舍友在宿舍里看 QFT，我还卡在 GR 的入门这里过不去. 进度好慢，精神状况也堪忧，不知道要怎么办才好了.\n\nnvpy 明天到学校，想说见个面来着，结果今天又状态这么差，估计又要三四点睡觉吧... 每天也不知道自己在忙什么，说是说「哎呀要接受自己在短时间内『一事无成』」，结果到头来纯粹是自己哪哪不行的说辞.\n\n好像不知道从什么时候开始我已经害怕做出改变了. 茫然. 我要干什么？",
-    "content_type": "text/markdown",
-    "interaction_policy": {
-      "can_favourite": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reply": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reblog": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      }
-    }
-  },
-  {
-    "id": "01K4G43D580HBTTJ0PTE04YJ21",
-    "created_at": "2025-09-06T18:20:01.066Z",
-    "edited_at": null,
-    "in_reply_to_id": null,
-    "in_reply_to_account_id": null,
-    "sensitive": false,
-    "spoiler_text": "",
-    "visibility": "public",
-    "language": "zh",
-    "uri": "https://scg.owu.one/users/physnya/statuses/01K4G43D580HBTTJ0PTE04YJ21",
-    "url": "https://scg.owu.one/@physnya/statuses/01K4G43D580HBTTJ0PTE04YJ21",
-    "replies_count": 0,
-    "reblogs_count": 0,
-    "favourites_count": 2,
-    "favourited": false,
-    "reblogged": false,
-    "muted": false,
-    "bookmarked": false,
-    "pinned": false,
-    "content": "<p>用 MacBook Pro 发的第一条嘟文 :ab_bncefst:</p><p>6 号晚上收到的电脑，第一感受就是屏幕清晰度和亮度和之前的 thinkbook 完全不一样；另外因为是最新的 M4，感觉性能也好很多，尝试 localhost 自己的站点，加载速度是之前的好几倍.</p><p>这条嘟文就顺便作为在 Mac 上用 ssh 连接到 GitHub 的一个测试吧，更新一下 blog 的「动态」页面.</p>",
-    "reblog": null,
-    "application": {
-      "name": "Phanpy",
-      "website": "https://phanpy.social"
-    },
-    "account": {
-      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
-      "username": "physnya",
-      "acct": "physnya",
-      "display_name": "physnya (复活...",
-      "locked": true,
-      "discoverable": true,
-      "indexable": false,
-      "noindex": true,
-      "bot": false,
-      "created_at": "2024-11-30T09:45:34.108Z",
-      "note": "<p>05 后，在读大学，物理系</p>",
-      "url": "https://scg.owu.one/@physnya",
-      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
-      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
-      "avatar_description": "夏目アンアン — 魔女化",
-      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
-      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
-      "followers_count": 22,
-      "following_count": 12,
-      "statuses_count": 170,
-      "last_status_at": "2026-11-21",
-      "emojis": [],
-      "fields": [
-        {
-          "name": "菲兹克斯喵 の blog",
-          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
-          "verified_at": null
-        },
-        {
-          "name": "菲兹克斯喵 at Bangumi",
-          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
-          "verified_at": null
-        }
-      ],
-      "theme": "programmer-socks-auto.css",
-      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
-      "enable_rss": true,
-      "hide_collections": true,
-      "group": false
-    },
-    "media_attachments": [],
-    "mentions": [],
-    "tags": [],
-    "emojis": [
-      {
-        "shortcode": "ab_bncefst",
-        "url": "https://scg.owu.one/fileserver/01VRVCHVVVD487SVZY2CP3N2W8/emoji/original/01MX7TGXVQZDN1KHTSCQZ5983C.gif",
-        "static_url": "https://scg.owu.one/fileserver/01VRVCHVVVD487SVZY2CP3N2W8/emoji/static/01MX7TGXVQZDN1KHTSCQZ5983C.png",
-        "visible_in_picker": true,
-        "category": "Blob"
-      }
-    ],
-    "card": null,
-    "poll": null,
-    "text": "用 MacBook Pro 发的第一条嘟文 :ab_bncefst: \n\n6 号晚上收到的电脑，第一感受就是屏幕清晰度和亮度和之前的 thinkbook 完全不一样；另外因为是最新的 M4，感觉性能也好很多，尝试 localhost 自己的站点，加载速度是之前的好几倍.\n\n这条嘟文就顺便作为在 Mac 上用 ssh 连接到 GitHub 的一个测试吧，更新一下 blog 的「动态」页面.",
     "content_type": "text/markdown",
     "interaction_policy": {
       "can_favourite": {

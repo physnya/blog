@@ -1,17 +1,17 @@
 {
-  "generatedAt": "2026-11-24T05:32:18.854Z",
+  "generatedAt": "2026-12-13T16:19:38.681Z",
   "counts": {
-    "notes": 340,
+    "notes": 343,
     "posts": 57,
-    "talks": 68,
-    "bangumi": 511
+    "talks": 66,
+    "bangumi": 513
   },
   "latest": {
     "note": {
-      "path": "/compact-object/lesson-10-xray/",
-      "title": "X-ray 源",
-      "excerpt": "X ray 双星：X ray 的光子难以穿过大气，其对应光子能量为 keV. 其中 keV 称为软 X ray，而余下波段称为硬 X ray. 1949 年人们第一次观测到来自...",
-      "isoDate": "2026-11-24T05:31:32.000Z",
+      "path": "/compact-object/lesson-12-nearby-smbhs/",
+      "title": "邻近宇宙的超大质量黑洞",
+      "excerpt": "我们上节课留下来的问题是，如果在银河系中心的一个小尺度区域内有很大的质量，一定是一个黑洞吗？ 如果是很多小质量的物体，那么它们之间会有相互碰撞，如果碰撞频率过于频繁，那么它就能...",
+      "isoDate": "2026-12-07T13:45:47.000Z",
       "collectionTitle": "黑洞与致密天体",
       "collectionPath": "/compact-object/"
     },
@@ -28,12 +28,12 @@
       ]
     },
     "talk": {
-      "path": "https://scg.owu.one/@physnya/statuses/01M802K0K2Z6D02HVAPH6A4VSE",
+      "path": "https://scg.owu.one/@physnya/statuses/01M9QVRHWM1TK38A6625C2MEXS",
       "title": "最近一条动态",
-      "excerpt": "我在凌晨啃食一只酱板鸭. 被卤料浸透的肌肉纤维划过我的食道. 我吞咽. 我只是有种一定要把这个瞬间写下来的想法，突如其来.",
-      "isoDate": "2026-11-21T22:10:50.082Z",
+      "excerpt": "朝闻道，昼闻道，暮闻道，夜闻道。今日闻五道，明日闻十道，然后得一夕安寝。起视四境，而道又至矣。 (↑并非原创，仅仅借用来作为某种感慨)",
+      "isoDate": "2026-12-13T14:08:59.796Z",
       "account": {
-        "displayName": "physnya (复活...",
+        "displayName": "physnya (质量流相撞的爆闪",
         "username": "physnya",
         "instanceDomain": "scg.owu.one",
         "profile": "https://scg.owu.one/@physnya",
@@ -41,19 +41,19 @@
       },
       "media": [],
       "stats": {
-        "replies": 0,
+        "replies": 1,
         "reblogs": 0,
-        "favourites": 3
+        "favourites": 0
       }
     },
     "bangumi": {
-      "title": "淡岛百景",
-      "subtitle": "淡島百景",
-      "excerpt": "淡岛歌剧学校里，梦想着站上舞台的少女们自全国各地齐聚而来。憧憬着歌舞剧明星而入学的新生・若菜。背负着挚友的思念努力学习的舍长・绢枝。散发出压倒性存在感的，美丽特待生・绘美。憧憬她、嫉妒她，并不...",
-      "isoDate": "2026-11-07T17:41:18.000Z",
-      "path": "https://bgm.tv/subject/493724",
-      "image": "https://lain.bgm.tv/r/400/pic/cover/l/bd/33/493724_V6lXx.jpg",
-      "score": 7.7,
+      "title": "轻松优俊 Full Gate！",
+      "subtitle": "うまゆる ふるげ～と！",
+      "excerpt": "由小小少女们带来的短篇动画系列“轻松优俊”！ 本次全体成员都将登场亮相，带来Full Gate的三分钟♪ 和大家一起轻松大·大·大集结☆☆☆ ちっこいウマ娘たちによるショートアニメシリーズ「う...",
+      "isoDate": "2026-12-06T12:12:14.000Z",
+      "path": "https://bgm.tv/subject/697060",
+      "image": "https://lain.bgm.tv/r/400/pic/cover/l/41/d3/697060_6ztHu.jpg",
+      "score": 5.1,
       "category": "动画",
       "status": "ing"
     }
