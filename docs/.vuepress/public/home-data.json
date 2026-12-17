@@ -1,30 +1,30 @@
 {
-  "generatedAt": "2026-12-13T16:19:38.681Z",
+  "generatedAt": "2026-12-17T06:50:14.294Z",
   "counts": {
-    "notes": 343,
-    "posts": 57,
-    "talks": 66,
+    "notes": 345,
+    "posts": 58,
+    "talks": 65,
     "bangumi": 513
   },
   "latest": {
     "note": {
-      "path": "/compact-object/lesson-12-nearby-smbhs/",
-      "title": "邻近宇宙的超大质量黑洞",
-      "excerpt": "我们上节课留下来的问题是，如果在银河系中心的一个小尺度区域内有很大的质量，一定是一个黑洞吗？ 如果是很多小质量的物体，那么它们之间会有相互碰撞，如果碰撞频率过于频繁，那么它就能...",
-      "isoDate": "2026-12-07T13:45:47.000Z",
-      "collectionTitle": "黑洞与致密天体",
-      "collectionPath": "/compact-object/"
+      "path": "/astro-physics/lesson-12-active-galaxies/",
+      "title": "活动星系",
+      "excerpt": "星暴星系：在红外光度明显高于光学光度，内部有巨大恒星形成的爆发区. 极亮红外星系：红外波段释放大部分能量的星系. 活动星系核 (AGN)：中心区域有一个极小而极亮的核，有强的非...",
+      "isoDate": "2026-12-17T06:03:09.000Z",
+      "collectionTitle": "天体物理",
+      "collectionPath": "/astro-physics/"
     },
     "post": {
-      "path": "/posts/tde-lecture/",
-      "title": "Tidal Disruption Events",
-      "excerpt": "这是我去 wxf 老师组会听北大的 yyh 老师讲的报告时记录的笔记，留作备份. 由于我之前并没有接触过 TDE 相关的内容，因此听得不是很明白，勉强记下来一些. Genera...",
-      "isoDate": "2026-11-06T12:28:34.000Z",
+      "path": "/posts/note-on-polarimetry-of-supernova/",
+      "title": "Type Ia 和核塌缩型的偏振",
+      "excerpt": "导师在组会做的一个小报告，权当备忘录 Why geometry? A new dimension. How to measure? Polometry. Ia 的两个问题是：我...",
+      "isoDate": "2026-12-17T06:49:32.000Z",
       "section": "lectures",
       "tags": [
         "astronomy",
         "lecture",
-        "tidal-disruption-events"
+        "supernova"
       ]
     },
     "talk": {

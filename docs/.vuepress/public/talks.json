@@ -1,5 +1,106 @@
 [
   {
+    "id": "01M9WVDR93H0V5V33FP6VN2QP6",
+    "created_at": "2026-12-15T12:39:18.052Z",
+    "edited_at": null,
+    "in_reply_to_id": "01M9CP09YVN5SNAAHKJDG0QRMV",
+    "in_reply_to_account_id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
+    "sensitive": false,
+    "spoiler_text": "",
+    "visibility": "public",
+    "language": "zh",
+    "uri": "https://scg.owu.one/users/physnya/statuses/01M9WVDR93H0V5V33FP6VN2QP6",
+    "url": "https://scg.owu.one/@physnya/statuses/01M9WVDR93H0V5V33FP6VN2QP6",
+    "replies_count": 0,
+    "reblogs_count": 0,
+    "favourites_count": 0,
+    "favourited": false,
+    "reblogged": false,
+    "muted": false,
+    "bookmarked": false,
+    "pinned": false,
+    "content": "<p>update：</p><p>首先是 TDE 这边，我感觉做出来一点有意思的东西了，和 GPT-6.3 一起做了两个 toy model 然后模拟一下光变曲线，观察它俩的形状，然后和筛选出来的 7 个 candidate 对比，看起来确实是不错的.</p><p>SNe Ia 这边，导师昨天凌晨给我发了一个邮件，简单介绍了一下他这几天的进展，看起来似乎我可以直接在他工作的基础上添砖加瓦一下就能够出比较好的结果 (？，但是我现在还没仔细看他给我的那一大堆东西.</p><p>唉怎么就快到期末周了，我还什么事情都没做呢...</p>",
+    "reblog": null,
+    "application": {
+      "name": "Elk (canary)",
+      "website": "https://fedora.tail2d99f9.ts.net:5314"
+    },
+    "account": {
+      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
+      "username": "physnya",
+      "acct": "physnya",
+      "display_name": "physnya (质量流相撞的爆闪",
+      "locked": true,
+      "discoverable": true,
+      "indexable": false,
+      "noindex": true,
+      "bot": false,
+      "created_at": "2024-11-30T09:45:34.108Z",
+      "note": "<p>05 后，在读大学，物理系</p>",
+      "url": "https://scg.owu.one/@physnya",
+      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
+      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
+      "avatar_description": "夏目アンアン — 魔女化",
+      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
+      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
+      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
+      "followers_count": 22,
+      "following_count": 12,
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
+      "emojis": [],
+      "fields": [
+        {
+          "name": "菲兹克斯喵 の blog",
+          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
+          "verified_at": null
+        },
+        {
+          "name": "菲兹克斯喵 at Bangumi",
+          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
+          "verified_at": null
+        }
+      ],
+      "theme": "programmer-socks-auto.css",
+      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
+      "enable_rss": true,
+      "hide_collections": true,
+      "group": false
+    },
+    "media_attachments": [],
+    "mentions": [],
+    "tags": [],
+    "emojis": [],
+    "card": null,
+    "poll": null,
+    "text": "update：\n\n首先是 TDE 这边，我感觉做出来一点有意思的东西了，和 GPT-6.3 一起做了两个 toy model 然后模拟一下光变曲线，观察它俩的形状，然后和筛选出来的 7 个 candidate 对比，看起来确实是不错的.\n\nSNe Ia 这边，导师昨天凌晨给我发了一个邮件，简单介绍了一下他这几天的进展，看起来似乎我可以直接在他工作的基础上添砖加瓦一下就能够出比较好的结果 (？，但是我现在还没仔细看他给我的那一大堆东西.\n\n唉怎么就快到期末周了，我还什么事情都没做呢...",
+    "content_type": "text/markdown",
+    "interaction_policy": {
+      "can_favourite": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reply": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      },
+      "can_reblog": {
+        "automatic_approval": [
+          "public",
+          "me"
+        ],
+        "manual_approval": []
+      }
+    }
+  },
+  {
     "id": "01M9QW7H98RKJ7BMYT9103YMEY",
     "created_at": "2026-12-13T14:17:10.696Z",
     "edited_at": null,
@@ -47,8 +148,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -148,8 +249,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -249,8 +350,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -314,7 +415,7 @@
     "language": "zh",
     "uri": "https://scg.owu.one/users/physnya/statuses/01M9CP09YVN5SNAAHKJDG0QRMV",
     "url": "https://scg.owu.one/@physnya/statuses/01M9CP09YVN5SNAAHKJDG0QRMV",
-    "replies_count": 1,
+    "replies_count": 2,
     "reblogs_count": 0,
     "favourites_count": 0,
     "favourited": false,
@@ -350,8 +451,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -451,8 +552,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -552,8 +653,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -653,8 +754,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -754,8 +855,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -855,8 +956,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -956,8 +1057,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -1057,8 +1158,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -1158,8 +1259,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -1259,8 +1360,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -1360,8 +1461,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -1461,8 +1562,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -1562,8 +1663,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -1663,8 +1764,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -1764,8 +1865,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -1865,8 +1966,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -1966,8 +2067,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -2067,8 +2168,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -2168,8 +2269,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -2269,8 +2370,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -2370,8 +2471,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -2471,8 +2572,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -2577,8 +2678,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -2678,8 +2779,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -2867,8 +2968,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -2968,8 +3069,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -3069,8 +3170,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -3170,8 +3271,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -3271,8 +3372,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -3372,8 +3473,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -3473,8 +3574,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -3574,8 +3675,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -3680,8 +3781,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -3781,8 +3882,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -3882,8 +3983,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -3983,8 +4084,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -4084,8 +4185,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -4185,8 +4286,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -4286,8 +4387,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -4387,8 +4488,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -4488,8 +4589,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -4589,8 +4690,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -4690,8 +4791,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -4791,8 +4892,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -4892,8 +4993,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -4993,8 +5094,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -5094,8 +5195,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -5195,8 +5296,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -5296,8 +5397,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -5397,8 +5498,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -5498,8 +5599,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -5716,8 +5817,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -5825,8 +5926,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -5926,8 +6027,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -6027,8 +6128,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -6128,8 +6229,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -6229,8 +6330,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -6330,8 +6431,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -6431,8 +6532,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -6532,8 +6633,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -6633,8 +6734,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -6734,8 +6835,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -6865,8 +6966,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -6966,8 +7067,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -7067,8 +7168,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -7168,8 +7269,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -7328,8 +7429,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -7429,8 +7530,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -7530,8 +7631,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -7893,8 +7994,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -8024,8 +8125,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -8133,8 +8234,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -8234,8 +8335,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -8452,8 +8553,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -8553,8 +8654,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -8654,8 +8755,8 @@
       "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
       "followers_count": 22,
       "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
+      "statuses_count": 178,
+      "last_status_at": "2026-12-13",
       "emojis": [],
       "fields": [
         {
@@ -8682,107 +8783,6 @@
     "card": null,
     "poll": null,
     "text": "迁移系科协的 gitea 数据库，从 12:00 搞到现在还没弄完，明天中午去传文件好了.\n\nMediaWiki 我恨你.",
-    "content_type": "text/markdown",
-    "interaction_policy": {
-      "can_favourite": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reply": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      },
-      "can_reblog": {
-        "automatic_approval": [
-          "public",
-          "me"
-        ],
-        "manual_approval": []
-      }
-    }
-  },
-  {
-    "id": "01K5S5BXJJCWFD15V660X6XTVX",
-    "created_at": "2025-09-22T16:51:00.306Z",
-    "edited_at": null,
-    "in_reply_to_id": null,
-    "in_reply_to_account_id": null,
-    "sensitive": false,
-    "spoiler_text": "",
-    "visibility": "public",
-    "language": "zh-Hans",
-    "uri": "https://scg.owu.one/users/physnya/statuses/01K5S5BXJJCWFD15V660X6XTVX",
-    "url": "https://scg.owu.one/@physnya/statuses/01K5S5BXJJCWFD15V660X6XTVX",
-    "replies_count": 0,
-    "reblogs_count": 0,
-    "favourites_count": 0,
-    "favourited": false,
-    "reblogged": false,
-    "muted": false,
-    "bookmarked": false,
-    "pinned": false,
-    "content": "<p>不是，卡米那你怎么似了啊😧</p><p>这推动主角成长的手法疑似有点…</p>",
-    "reblog": null,
-    "application": {
-      "name": "IceCubesApp",
-      "website": "https://github.com/Dimillian/IceCubesApp"
-    },
-    "account": {
-      "id": "01S7TWZEND5J9SQ9XRCDCR3VCJ",
-      "username": "physnya",
-      "acct": "physnya",
-      "display_name": "physnya (质量流相撞的爆闪",
-      "locked": true,
-      "discoverable": true,
-      "indexable": false,
-      "noindex": true,
-      "bot": false,
-      "created_at": "2024-11-30T09:45:34.108Z",
-      "note": "<p>05 后，在读大学，物理系</p>",
-      "url": "https://scg.owu.one/@physnya",
-      "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png",
-      "avatar_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01KPP1TAV7M13JWG6BK3QG1S83.webp",
-      "avatar_description": "夏目アンアン — 魔女化",
-      "avatar_media_id": "01KPP1TAV7M13JWG6BK3QG1S83",
-      "header": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_static": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/small/01JWBWBD49E74T21MTSGBJ2JT1.jpeg",
-      "header_media_id": "01JWBWBD49E74T21MTSGBJ2JT1",
-      "followers_count": 22,
-      "following_count": 12,
-      "statuses_count": 177,
-      "last_status_at": "2026-12-10",
-      "emojis": [],
-      "fields": [
-        {
-          "name": "菲兹克斯喵 の blog",
-          "value": "<a href=\"https://physnya.top/\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://physnya.top/</a>",
-          "verified_at": null
-        },
-        {
-          "name": "菲兹克斯喵 at Bangumi",
-          "value": "<a href=\"https://bgm.tv/user/llr\" rel=\"nofollow noreferrer noopener\" target=\"_blank\">https://bgm.tv/user/llr</a>",
-          "verified_at": null
-        }
-      ],
-      "theme": "programmer-socks-auto.css",
-      "custom_css": "@import url(\"https://chinese-fonts-cdn.deno.dev/packages/lxgwwenkaibright/dist/LXGWBright-Regular/result.css\");\n@import url('https://cdn.jsdelivr.net/npm/lxgw-wenkai-webfont@1.7.0/style.min.css');\n\n.page {\n  font-family: \"LXGW Bright\" !important;\n}",
-      "enable_rss": true,
-      "hide_collections": true,
-      "group": false
-    },
-    "media_attachments": [],
-    "mentions": [],
-    "tags": [],
-    "emojis": [],
-    "card": null,
-    "poll": null,
-    "text": "不是，卡米那你怎么似了啊😧\n\n这推动主角成长的手法疑似有点…",
     "content_type": "text/markdown",
     "interaction_policy": {
       "can_favourite": {

@@ -15,6 +15,8 @@ export default defineCollection({
         "lesson-6",
         "lesson-7",
         "lesson-9",
+        "lesson-10",
+        "lesson-12",
       ],
     },
   ],
