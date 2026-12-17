@@ -1,0 +1,61 @@
+{
+  "generatedAt": "2026-12-17T06:54:23.473Z",
+  "counts": {
+    "notes": 345,
+    "posts": 58,
+    "talks": 65,
+    "bangumi": 513
+  },
+  "latest": {
+    "note": {
+      "path": "/astro-physics/lesson-12-active-galaxies/",
+      "title": "活动星系",
+      "excerpt": "星暴星系：在红外光度明显高于光学光度，内部有巨大恒星形成的爆发区. 极亮红外星系：红外波段释放大部分能量的星系. 活动星系核 (AGN)：中心区域有一个极小而极亮的核，有强的非...",
+      "isoDate": "2026-12-17T14:03:09.000Z",
+      "collectionTitle": "天体物理",
+      "collectionPath": "/astro-physics/"
+    },
+    "post": {
+      "path": "/posts/note-on-polarimetry-of-supernova/",
+      "title": "Type Ia 和核塌缩型的偏振",
+      "excerpt": "导师在组会做的一个小报告，权当备忘录 Why geometry? A new dimension. How to measure? Polometry. Ia 的两个问题是：我...",
+      "isoDate": "2026-12-17T14:49:32.000Z",
+      "section": "lectures",
+      "tags": [
+        "astronomy",
+        "lecture",
+        "supernova"
+      ]
+    },
+    "talk": {
+      "path": "https://scg.owu.one/@physnya/statuses/01M9QVRHWM1TK38A6625C2MEXS",
+      "title": "最近一条动态",
+      "excerpt": "朝闻道，昼闻道，暮闻道，夜闻道。今日闻五道，明日闻十道，然后得一夕安寝。起视四境，而道又至矣。 (↑并非原创，仅仅借用来作为某种感慨)",
+      "isoDate": "2026-12-13T14:08:59.796Z",
+      "account": {
+        "displayName": "physnya (质量流相撞的爆闪",
+        "username": "physnya",
+        "instanceDomain": "scg.owu.one",
+        "profile": "https://scg.owu.one/@physnya",
+        "avatar": "https://scg.owu.one/fileserver/01S7TWZEND5J9SQ9XRCDCR3VCJ/attachment/original/01KPP1TAV7M13JWG6BK3QG1S83.png"
+      },
+      "media": [],
+      "stats": {
+        "replies": 1,
+        "reblogs": 0,
+        "favourites": 0
+      }
+    },
+    "bangumi": {
+      "title": "轻松优俊 Full Gate！",
+      "subtitle": "うまゆる ふるげ～と！",
+      "excerpt": "由小小少女们带来的短篇动画系列“轻松优俊”！ 本次全体成员都将登场亮相，带来Full Gate的三分钟♪ 和大家一起轻松大·大·大集结☆☆☆ ちっこいウマ娘たちによるショートアニメシリーズ「う...",
+      "isoDate": "2026-12-06T12:12:14.000Z",
+      "path": "https://bgm.tv/subject/697060",
+      "image": "https://lain.bgm.tv/r/400/pic/cover/l/41/d3/697060_6ztHu.jpg",
+      "score": 5.1,
+      "category": "动画",
+      "status": "ing"
+    }
+  }
+}
